@@ -1,0 +1,16 @@
+django==2.2.4
+djangorestframework==3.10.2
+drf-yasg==1.16.1
+celery==4.4.2
+ansible==2.9.16
+pan-os-python==1.0.2
+packaging==20.4
+xmltodict==0.12.0
+python-json-logger==0.1.11
+redis==3.5.2
+uwsgi==2.0.18
+paramiko==3.4.0
+netmiko==3.4.0
+django-redis==4.12.1
+requests==2.23.0
+ttp==0.9.5

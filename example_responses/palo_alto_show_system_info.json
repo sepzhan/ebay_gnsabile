@@ -1,0 +1,49 @@
+{
+  "response": {
+    "@status": "success",
+    "result": {
+      "system": {
+        "hostname": "manchineel-a",
+        "ip-address": "10.246.101.17",
+        "public-ip-address": "unknown",
+        "netmask": "255.255.255.128",
+        "default-gateway": "10.246.101.1",
+        "is-dhcp": "no",
+        "ipv6-address": "unknown",
+        "ipv6-link-local-address": "fe80::290:bff:fe1e:c466/64",
+        "ipv6-default-gateway": null,
+        "mac-address": "00:90:0b:1e:c4:66",
+        "time": "Thu May 28 00:21:12 2020",
+        "uptime": "133 days, 9:19:50",
+        "devicename": "manchineel-a",
+        "family": "5000",
+        "model": "PA-5050",
+        "serial": "0009C100566",
+        "cloud-mode": "non-cloud",
+        "sw-version": "8.1.12",
+        "global-protect-client-package-version": "5.0.1",
+        "app-version": "8238-5943",
+        "app-release-date": "2020/02/14 10:40:00 PST",
+        "av-version": "0",
+        "av-release-date": null,
+        "threat-version": "8238-5943",
+        "threat-release-date": "2020/02/14 10:40:00 PST",
+        "wf-private-version": "0",
+        "wf-private-release-date": "unknown",
+        "url-db": "paloaltonetworks",
+        "wildfire-version": "0",
+        "wildfire-release-date": null,
+        "url-filtering-version": "20200528.20110",
+        "global-protect-datafile-version": "0",
+        "global-protect-datafile-release-date": "unknown",
+        "global-protect-clientless-vpn-version": "0",
+        "global-protect-clientless-vpn-release-date": null,
+        "logdb-version": "8.1.8",
+        "platform-family": "5000",
+        "vpn-disable-mode": "off",
+        "multi-vsys": "on",
+        "operational-mode": "normal"
+      }
+    }
+  }
+}

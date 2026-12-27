@@ -1,0 +1,56 @@
+{
+  "response": {
+    "@status": "success",
+    "result": {
+      "licenses": {
+        "entry": [
+          {
+            "feature": "WildFire License",
+            "description": "WildFire signature feed, integrated WildFire logs, WildFire API",
+            "serial": "0009C100566",
+            "issued": "March 16, 2018",
+            "expires": "November 17, 2020",
+            "expired": "no",
+            "authcode": null
+          },
+          {
+            "feature": "GlobalProtect Portal",
+            "description": "GlobalProtect Portal License",
+            "serial": "0009C100566",
+            "issued": "March 16, 2018",
+            "expires": "Never",
+            "expired": "no",
+            "authcode": null
+          },
+          {
+            "feature": "Threat Prevention",
+            "description": "Threat Prevention",
+            "serial": "0009C100566",
+            "issued": "March 16, 2018",
+            "expires": "November 17, 2020",
+            "expired": "no",
+            "authcode": null
+          },
+          {
+            "feature": "PAN-DB URL Filtering",
+            "description": "Palo Alto Networks URL Filtering License",
+            "serial": "0009C100566",
+            "issued": "March 16, 2018",
+            "expires": "November 17, 2020",
+            "expired": "no",
+            "authcode": null
+          },
+          {
+            "feature": "GlobalProtect Gateway",
+            "description": "GlobalProtect Gateway License",
+            "serial": "0009C100566",
+            "issued": "March 16, 2018",
+            "expires": "November 17, 2020",
+            "expired": "no",
+            "authcode": null
+          }
+        ]
+      }
+    }
+  }
+}

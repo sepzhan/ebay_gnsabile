@@ -1,0 +1,92 @@
+{
+  "msg": "Rule matched",
+  "rule": {
+    "fromzone": [
+      "Corp",
+      "VPN"
+    ],
+    "tozone": [
+      "Corp",
+      "VPN"
+    ],
+    "source": [
+      "any"
+    ],
+    "source_user": [
+      "any"
+    ],
+    "hip_profiles": [
+      "any"
+    ],
+    "destination": [
+      "any"
+    ],
+    "application": [
+      "any"
+    ],
+    "service": [
+      "application-default"
+    ],
+    "category": [
+      "any"
+    ],
+    "action": "allow",
+    "log_setting": null,
+    "log_start": null,
+    "log_end": null,
+    "description": null,
+    "type": null,
+    "tag": null,
+    "negate_source": null,
+    "negate_destination": null,
+    "disabled": null,
+    "schedule": null,
+    "icmp_unreachable": null,
+    "disable_server_response_inspection": null,
+    "group": null,
+    "negate_target": null,
+    "target": null,
+    "virus": null,
+    "spyware": null,
+    "vulnerability": null,
+    "url_filtering": null,
+    "file_blocking": null,
+    "wildfire_analysis": null,
+    "data_filtering": null,
+    "uuid": null,
+    "name": "n-QoS Tunnel Test Traffic"
+  },
+  "rulebase": "firewall-rulebase",
+  "invocation": {
+    "module_args": {
+      "provider": {
+        "ip_address": "manchineel-a.corpnet.ebay.com",
+        "username": "_Ansible_READONLY",
+        "password": "VALUE_SPECIFIED_IN_NO_LOG_PARAMETER",
+        "port": 443,
+        "api_key": null,
+        "serial_number": null
+      },
+      "destination_ip": "10.225.243.107",
+      "destination_port": 49,
+      "source_ip": "10.232.0.51",
+      "protocol": 6,
+      "rule_type": "security",
+      "source_zone": "Corp",
+      "destination_zone": "Corp",
+      "username": "admin",
+      "port": 443,
+      "vsys": "vsys1",
+      "ip_address": null,
+      "password": null,
+      "api_key": null,
+      "source_port": null,
+      "source_user": null,
+      "to_interface": null,
+      "application": null,
+      "category": null,
+      "vsys_id": null,
+      "rulebase": null
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "msg": "Rule matched",
+  "rule": {
+    "description": null,
+    "nat_type": null,
+    "fromzone": [
+      "Corp"
+    ],
+    "tozone": [
+      "LAB-To-CORP"
+    ],
+    "to_interface": null,
+    "service": "any",
+    "source": [
+      "111.111.111.111"
+    ],
+    "destination": [
+      "222.222.222.222"
+    ],
+    "source_translation_type": "static-ip",
+    "source_translation_address_type": null,
+    "source_translation_interface": null,
+    "source_translation_ip_address": null,
+    "source_translation_translated_addresses": null,
+    "source_translation_fallback_type": null,
+    "source_translation_fallback_translated_addresses": null,
+    "source_translation_fallback_interface": null,
+    "source_translation_fallback_ip_type": null,
+    "source_translation_fallback_ip_address": null,
+    "source_translation_static_translated_address": "10.225.242.62",
+    "source_translation_static_bi_directional": false,
+    "destination_translated_address": "10.225.241.23",
+    "destination_translated_port": null,
+    "ha_binding": null,
+    "disabled": false,
+    "negate_target": null,
+    "target": null,
+    "tag": null,
+    "destination_dynamic_translated_address": null,
+    "destination_dynamic_translated_port": null,
+    "destination_dynamic_translated_distribution": null,
+    "uuid": null,
+    "name": "Test"
+  },
+  "rulebase": "firewall-rulebase",
+  "invocation": {
+    "module_args": {
+      "provider": {
+        "ip_address": "manchineel-a.corpnet.ebay.com",
+        "username": "_Ansible_READONLY",
+        "password": "VALUE_SPECIFIED_IN_NO_LOG_PARAMETER",
+        "port": 443,
+        "api_key": null,
+        "serial_number": null
+      },
+      "destination_ip": "222.222.222.222",
+      "destination_port": 443,
+      "source_ip": "111.111.111.111",
+      "protocol": 6,
+      "rule_type": "nat",
+      "username": "admin",
+      "port": 443,
+      "vsys": "vsys1",
+      "ip_address": null,
+      "password": null,
+      "api_key": null,
+      "source_zone": null,
+      "source_port": null,
+      "source_user": null,
+      "to_interface": null,
+      "destination_zone": null,
+      "application": null,
+      "category": null,
+      "vsys_id": null,
+      "rulebase": null
+    }
+  }
+}

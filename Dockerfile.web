@@ -1,0 +1,17 @@
+FROM python:3.8.5-buster
+
+WORKDIR /app
+
+ADD ./requirements.txt /app
+
+RUN apt-get update -y && apt-get install vim -y
+
+RUN pip install -Ur requirements.txt
+
+ADD . /app
+
+ENV MANAGEMENT_BY=local
+
+EXPOSE 8000
+
+CMD ["uwsgi", "--ini", "uwsgi.ini"]

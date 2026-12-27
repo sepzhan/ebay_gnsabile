@@ -1,0 +1,14 @@
+.git
+.gitignore
+LICENSE
+VERSION
+README.md
+Changelog.md
+Makefile
+docker-compose.yml
+docs
+test*
+my_test*
+.idea
+db.sqlite3
+venv
